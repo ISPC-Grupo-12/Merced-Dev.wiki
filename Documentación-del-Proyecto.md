@@ -1,2 +1,91 @@
-**El nombre del equipo Merced fue remplazado por _Merced Dev_ para evitar confusiones**
+## **El nombre del equipo Merced fue remplazado por _Merced Dev_ para evitar confusiones.** 
+El equipo anteriormente se denominaba **Merced**. Para evitar confusiones con el nombre del sitio web trabajado en las materias: proyecto integrador y programación fullstack, adoptamos la nueva denominación **Merced Dev**.  
+En esta documentación se consta el cambio del nombre.
+
+# ¡Bienvenidos a la wiki de nuestra empresa Merced Dev 😄! <br>
+Nosotros somos un conjunto de programadores ubicados en Argentina que desarrollan paginas web. Somos un equipo responsable y trabajador, cada uno cuenta con diferentes conocimientos sobre este gran y extenso mundo. Ahora mismo, nos encuentras en el proceso de desarrollo de nuestra página en Wordpress, así que acompáñanos a detallar: su estructura, el plan de menú y las responsabilidades de cada miembro del equipo.
+
+## Estructura de la página en Wordpress 
+* Página de inicio → es nuestra página principal, cuenta con una presentación breve de la empresa.
+
+* Página de presentación → mostrará nuestra: misión, visión y valores como empresa. 
+
+* Página de nuestros integrantes → subpáginas individuales con el Currículum Vitae de cada miembro.
+
+* Página de tecnologías → es una sección con las tecnologías que el grupo domina, cada una acompañada de una breve explicación.
+
+* Página de experiencia laboral → es un blog que contiene nuestros proyectos y experiencias.
+
+* Página de servicios → descripción de los trabajos que realizamos: desarrollo web, mantenimiento, diseño UI/UX.
+
+* Página de contacto → presenta diferentes opciones para hablar con nosotros sin costo alguno. Un formulario de contacto, un e-mail institucional y nuestras redes sociales.
+
+* Tienda Online → apartado de compra con nuestros productos y servicios (WooCommerce).
+
+
+## El plan del menú principal será:
+
+* Inicio
+
+* Presentación (Misión y Visión)
+
+* Integrantes
+
+    * CV de la integrante Lara Gele
+
+    * CV del integrante Luciano Nazareno Di Leo Rodríguez
+
+    * CV del integrante Mayco David Ardiles 
+
+    * CV del integrante Pedro González 
+
+* Tecnologías
+
+    * HTML & CSS
+
+    * JavaScript
+
+    * Python 
+
+    * WordPress
+
+    * Otras tecnologías
+
+* Experiencia Laboral (Blog)
+
+* Contacto
+
+
+## Responsabilidad de los integrantes
+
+* Scrum Master: Luciano Nazareno Di Leo Rodríguez
+
+    * Es el encargado de la entrega de los trabajos en tiempo y forma.
+    * Usuario de GitHub: D-LucianoDiLeo.
+    * 
+
+* Responsable de Documentación: Lara Gele
+
+    * Redacción y actualización de la Wiki.
+    * Subir el contenido desarrollado en la wiki como un pdf en el repositorio. 
+    * Usuario de GitHub: laragele2005.
+
+* Responsable de Infraestructura: Mayco David Ardiles
+
+    * Responsable de configurar y crear el sitio.
+    * Creación del usuario y la contraseña segura, deberá almacenarla en un docs privado.
+    * Usuario de GitHub: DarkSei112
+
+* Responsable del Readme: Pedro González 
+    * Responsable de la redacción de los contenidos del readme.
+    * Usuario de github: pedrogonzalez1212
+
+* Otros participantes del grupo no activos:
+    * Conrado Alvarez:
+        * Actualmente cursa la materia Proyecto integrador, se encuentra en estado de observador en las materias: Programación Fullstack y Sistema de gestión de contenidos. 
+        * Usuario de github: ConradoExequiel
+    *  Cintia Paola Osorio Duarte:
+        * Actualmente cursa las materias Proyecto integrador y Programacion Fullstack en estado de recursante.
+        * Usuario de GitHub: CintiaOsorioDuartesakura
+
 
