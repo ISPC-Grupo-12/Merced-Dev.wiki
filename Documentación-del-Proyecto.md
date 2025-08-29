@@ -83,7 +83,7 @@ Nosotros somos un conjunto de programadores ubicados en Argentina que desarrolla
 * Responsable del Readme: Pedro González 
     * Corredactor de los contenidos del readme.
     * Usuario de github: pedrogonzalez1212
-    * Link de la carpeta en drive: 
+    * Link de la carpeta en drive: https://drive.google.com/drive/folders/1oIrL9xLCYtB484cHi7XvJt6o3h4mbdEN?usp=sharing
 
 * Otros participantes del grupo no activos:
     * Conrado Alvarez:
