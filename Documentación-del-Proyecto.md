@@ -63,7 +63,7 @@ Nosotros somos un conjunto de programadores ubicados en Argentina que desarrolla
     * Es el encargado de la entrega de los trabajos en tiempo y forma.
     * Corredactor de los contenidos del readme.
     * Usuario de GitHub: D-LucianoDiLeo.
-    * Link de la carpeta en drive: 
+    * Link de la carpeta en drive: https://drive.google.com/drive/folders/1AUZay3KEyhLtkFwRkAiyq_zaBG_HheV5?usp=sharing
 
 
 * Responsable de Documentación: Lara Gele
