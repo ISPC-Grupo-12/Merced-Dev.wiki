@@ -61,24 +61,29 @@ Nosotros somos un conjunto de programadores ubicados en Argentina que desarrolla
 * Scrum Master: Luciano Nazareno Di Leo Rodríguez
 
     * Es el encargado de la entrega de los trabajos en tiempo y forma.
+    * Corredactor de los contenidos del readme.
     * Usuario de GitHub: D-LucianoDiLeo.
-    * 
+    * Link de la carpeta en drive: 
+
 
 * Responsable de Documentación: Lara Gele
 
     * Redacción y actualización de la Wiki.
     * Subir el contenido desarrollado en la wiki como un pdf en el repositorio. 
     * Usuario de GitHub: laragele2005.
+    * Link de la carpeta en drive: https://drive.google.com/drive/folders/1PUEbwLQ474Q4gBwO2p9cg7ZMTyMve9QZ?usp=sharing
 
 * Responsable de Infraestructura: Mayco David Ardiles
 
     * Responsable de configurar y crear el sitio.
     * Creación del usuario y la contraseña segura, deberá almacenarla en un docs privado.
     * Usuario de GitHub: DarkSei112
+    * Link de la carpeta en drive: 
 
 * Responsable del Readme: Pedro González 
-    * Responsable de la redacción de los contenidos del readme.
+    * Corredactor de los contenidos del readme.
     * Usuario de github: pedrogonzalez1212
+    * Link de la carpeta en drive: 
 
 * Otros participantes del grupo no activos:
     * Conrado Alvarez:
