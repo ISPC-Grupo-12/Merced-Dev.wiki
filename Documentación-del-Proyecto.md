@@ -78,7 +78,7 @@ Nosotros somos un conjunto de programadores ubicados en Argentina que desarrolla
     * Responsable de configurar y crear el sitio.
     * Creación del usuario y la contraseña segura, deberá almacenarla en un docs privado.
     * Usuario de GitHub: DarkSei112
-    * Link de la carpeta en drive: 
+    * Link de la carpeta en drive: https://drive.google.com/drive/folders/1oJwlVP9VnQPZZm2wzc9iep5LTF0WXxdp?usp=drive_link
 
 * Responsable del Readme: Pedro González 
     * Corredactor de los contenidos del readme.
