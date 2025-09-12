@@ -1,6 +1,8 @@
+# Comienzo del sprint 1: 12/09/2025
+Se le da inicio al sprint uno cuya finalización será el día 19/09/2025. En este tiempo se continuara el trabajo en la página en Wordpress de Merced-Dev.
 ## Ceremonias Scrum: 
-Día 06/09/25 se realizo un meeting grupal con el objetivo de dividir las responsabilidades. 
-Presentes en la reunión: 
+Día 06/09/25 se realizo un meeting grupal con el objetivo de dividir las responsabilidades. <br/>
+Presentes en la reunión: <br/>
 * Luciano Nazareno Di Leo Rodríguez
 * Lara Gele
 * Mayco David Ardiles
