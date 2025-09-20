@@ -23,3 +23,19 @@ Presentes en la reunión: <br/>
     * Seguir completando la página wiki en github.
 ### Comentarios importantes:
 El compañero Conrado Álvarez nos informo que iba a abandonar la tecnicatura ya que se encontraba en condición de observador en 2 materias.
+
+## Ceremonias Scrum: 
+Día 18/09/25 se realizo un meeting grupal por discord por motivos del diseño de las páginas en wordpress<br/>
+Presentes en la reunión: <br/>
+* Luciano Nazareno Di Leo Rodríguez
+* Lara Gele
+
+## Ceremonias Scrum: 
+Día 19/09/25 se realizo un meeting grupal por discord con el objetivo de terminar de discutir pequeños ajustes finales<br/>
+Presentes en la reunión: <br/>
+* Luciano Nazareno Di Leo Rodríguez
+* Mayco David Ardiles
+* Pedro González
+### Observaciónes importantes
+* La página de inicio fue finalmente realizada en un breve tiempo por Lara Gele ante la ausencia de la misma.
+
