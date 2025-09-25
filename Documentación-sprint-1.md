@@ -39,3 +39,17 @@ Presentes en la reunión: <br/>
 ### Observaciónes importantes
 * La página de inicio fue finalmente realizada en un breve tiempo por Lara Gele ante la ausencia de la misma.
 
+## Retrospective meeting
+Sprint 1: Merced-Dev <br/>
+Período: 12 de septiembre hasta 19 de septiembre. <br/>
+Lo que funcionó bien
+* Al finalizar el sprint, se generó un espacio de diálogo donde se reconocieron errores y se propusieron mejoras concretas para el siguiente ciclo. 
+* A pesar de los desafíos, se avanzó en las tareas asignadas con responsabilidad y enfoque técnico. 
+
+Lo que no funcionó 
+* No se mantuvo un canal activo para compartir avances o bloqueos, lo que dificultó la coordinación entre integrantes. 
+* Las tareas no fueron distribuidas con precisión, lo que generó inequidad en la carga de trabajo y afectó los tiempos de entrega. 
+
+Mejoras para el próximo sprint 
+* Implementar reuniones periódicas (diarias o interdiarias) para sincronizar avances y resolver bloqueos. 
+* Fomentar la comunicación continua, incluso con mensajes breves, para mantener la visibilidad del progreso.
