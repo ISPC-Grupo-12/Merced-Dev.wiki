@@ -93,21 +93,21 @@ Nosotros somos un conjunto de programadores ubicados en Argentina que desarrolla
         * Abandono la tecnicatura. 
         * Usuario de github: ConradoExequiel
 
-* Retrospective meeting
+## Retrospective meeting
 Sprint 0 – Merced Dev
 
 Período: 21 de agosto al 29 de agosto
 
-Qué funcionó mal
+* Qué funcionó mal
 
 La estimación de tiempo que pensamos que llevaría cada tarea no fue la la prevista, generando la inequidad de la cantidad de trabajo realizado por cada integrante.
 
 
-Qué funcionó bien
+* Qué funcionó bien
 
 La comunicación dentro del equipo fue clara y eficaz.
 Hubo compañerismo al momento de ayudar con la instalación de programas y en la resolución de problemas.
 
-Qué se puede mejorar
+* Qué se puede mejorar
 Ser más conscientes y realistas al estimar el tiempo que tomará cada tarea.
 
