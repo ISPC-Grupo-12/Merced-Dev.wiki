@@ -60,6 +60,3 @@ Lo que no funcionó
 * No se mantuvo un canal activo para compartir avances o bloqueos, lo que dificultó la coordinación entre integrantes. 
 * Las tareas no fueron distribuidas con precisión, lo que generó inequidad en la carga de trabajo y afectó los tiempos de entrega. 
 
-Mejoras para el próximo sprint 
-*  
-* 
