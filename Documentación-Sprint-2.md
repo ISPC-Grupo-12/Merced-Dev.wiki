@@ -19,7 +19,7 @@ Día 29/09/25 se realizo la division de las tareas mediante el grupo de WhatsApp
 > * Wordpress: Experiencia laboral
 > * ABP: cronograma y producto final.
 > 
-Lara Gele : 
+**Lara Gele : 
 >  Wordpress: WooCommerce
 >  ABP: objetivos, objetivos específicos.
 > 
@@ -37,7 +37,7 @@ Presentes en la reunión: <br/>
 * Pedro González
 * Lara Gele
 ### Observaciónes importantes
-*.
+*
 ## Ceremonias Scrum:
 Dia 08/10/2025 se realizo un meeting grupal por discord con el objetivo de revisar los detalles antes del cierre del Sprint 2
 <br/>
