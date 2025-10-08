@@ -8,3 +8,6 @@ Cada sección corresponde a un Sprint, donde detallamos los avances, decisiones 
 * [Documentación del Sprint 0 - Puesta en marcha y quienes somos](https://github.com/ISPC-Grupo-12/Merced-Dev/wiki/Documentación-Sprint-0)
 * [Documentación del Sprint 1 - Construcción de páginas en Wordpress](https://github.com/ISPC-Grupo-12/Merced-Dev/wiki/Documentación-sprint-1)
 
+## Archivos sobre la presentación final del proyecto 📃 (Trabajando)
+* [Estructura de ABP Merced Dev] (https://docs.google.com/document/d/1HDYNsmyyDYSeN0BXDav-AzNFJBKQtFFjgdAOVk3xARI/edit?usp=sharing)
+* [Poster ABP Merced Dev] (https://www.canva.com/design/DAG1PorhLXI/JbF2hFt_4qMz1uHCUNZUbQ/view?utm_content=DAG1PorhLXI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h1ba81f1ca0)
