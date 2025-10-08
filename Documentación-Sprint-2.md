@@ -45,7 +45,9 @@ Presentes en la reunión: <br/>
 * Luciano Nazareno Di Leo Rodríguez
 * Pedro González
 * Lara Gele
+
 ** Mayco David Ardiles Ausente.
+
 ## Retrospective meeting
 Sprint 2: Merced-Dev <br/>
 Período: 26 de septiembre hasta 09 de octubre. <br/>
