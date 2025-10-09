@@ -6,28 +6,31 @@ Día 29/09/25 se realizo la division de las tareas mediante el grupo de WhatsApp
 
 
 ### División de responsabilidades: 
-> **Mayco David Ardiles  : 
->  
-> * Wordpress: Mejorar la página de inicio
-> * ABP: problemáticas y fundamentación.
-> 
-**Luciano Nazareno Di Leo Rodríguez : 
-> * Wordpress: Sección de tecnologías
-> * ABP: carátula, tipo de proyecto, unidades conceptuales.
-> 
-**Pedro Gonzalez : 
-> * Wordpress: Experiencia laboral
-> * ABP: cronograma y producto final.
-> 
-**Lara Gele : 
->  Wordpress: WooCommerce
->  ABP: objetivos, objetivos específicos.
-> 
-**Cintia Osorio Duarte : 
->  Actualizar la wiki con los contenidos de las reuniones
-### Comentarios importantes:
+* Mayco David Ardiles  : 
+    * Mejorar y optimizar la página de inicio
 
+* Luciano Nazareno Di Leo Rodríguez : 
+    * Sección Tecnologías: <br/>
+    
+        * Identificar las tecnologías que el grupo conoce. <br/>
+        * Crear una subopción en el menú de Tecnologías por cada tecnología. <br/>
+        * Para cada tecnología, crear una página que explique en qué consiste y para qué sirve.
+
+* Pedro Gonzalez : 
+    * Blog de Experiencia Laboral: <br/>
+        * Crear una categoría de blog llamada "Experiencia".
+        * Redactar y publicar al menos 3 entradas de blog sobre la experiencia laboral o proyectos académicos del grupo.
+        * Asignar todas las entradas a la categoría "Experiencia".
+        * Realizar páginas de Experiencia laboral.
  
+* Lara Gele : 
+    * Tienda WooCommerce: 
+        * Se puede agregar una tienda con 3 productos o servicios relacionados con la empresa/agencia/startup.
+
+* Cintia Osorio Duarte : 
+    * Actualizar la wiki con los contenidos de las reuniones
+
+
 
 ## Ceremonias Scrum: 
 Día 01/10/25 se realizo un meeting grupal por discord con el objetivo de terminar de discutir pequeños ajustes finales<br/>
@@ -36,27 +39,19 @@ Presentes en la reunión: <br/>
 * Mayco David Ardiles
 * Pedro González
 * Lara Gele
-### Observaciónes importantes
-*
+
+
 ## Ceremonias Scrum:
 Dia 08/10/2025 se realizo un meeting grupal por discord con el objetivo de revisar los detalles antes del cierre del Sprint 2
 <br/>
 Presentes en la reunión: <br/>
-* Luciano Nazareno Di Leo Rodríguez
-* Pedro González
-* Lara Gele
+* Luciano Nazareno Di Leo Rodríguez.
+* Pedro González.
+* Lara Gele.
+* Mayco David Ardiles.
 
-** Mayco David Ardiles Ausente.
+### Observaciónes importantes:
+* Luego de investigaciones extensas no se pudo solucionar la saturación de las imagenes subidas a Wordpress. Se intento renderizando las imagenes desde diferentes aplicaciones y plugins, sin embargo no se encontro ninguna solución. Se cree que es debido a las limitaciones del servidor respecto a los recursos brindados por el servicio gratis de infinityfree. 
 
 ## Retrospective meeting
-Sprint 2: Merced-Dev <br/>
-Período: 26 de septiembre hasta 09 de octubre. <br/>
-Lo que funcionó bien
-* Al finalizar el sprint, se generó un espacio de diálogo donde se reconocieron errores y se propusieron mejoras concretas para el siguiente ciclo. 
-* A pesar de los desafíos, se avanzó en las tareas asignadas con responsabilidad y enfoque técnico. 
-* Se mejoro la comunicación grupal. 
-
-Lo que no funcionó 
-* No se mantuvo un canal activo para compartir avances o bloqueos, lo que dificultó la coordinación entre integrantes. 
-* Las tareas no fueron distribuidas con precisión, lo que generó inequidad en la carga de trabajo y afectó los tiempos de entrega. 
 
