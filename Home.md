@@ -15,4 +15,4 @@ Cada sección corresponde a un Sprint, donde detallamos los avances, decisiones 
 
 ## Archivos adicionales
 * [Video evidencia de la página en Wordpress](https://youtu.be/0gm14pIk-Sg) 
-* [Precios de los servicios de Merced Dev] (https://docs.google.com/spreadsheets/d/1lDxmCnKYgxMR_I7_lLpiwk_MoNwVD3OSG-TB9hcuzx8/edit?usp=sharing)
+* [Precios de los servicios de Merced Dev](https://docs.google.com/spreadsheets/d/1lDxmCnKYgxMR_I7_lLpiwk_MoNwVD3OSG-TB9hcuzx8/edit?usp=sharing)
